@@ -18,4 +18,4 @@ tokio = { version = "1.53.3", features = ["macros", "rt-multi-thread"] }
 vaultrs = "0.8.0"
 
 [dev-dependencies]
-testcontainers = "0.28.0"
+testcontainers = "0.29.2"
